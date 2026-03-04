@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "42583818636",
+    "project_id": "outstation-otp",
+    "storage_bucket": "outstation-otp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:42583818636:android:d1428b19cf2d9713ae56a9",
+        "android_client_info": {
+          "package_name": "com.example.outstation_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDofX6FFSbCZuPp5e3mvwjqwYJ0hPnpGEw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
